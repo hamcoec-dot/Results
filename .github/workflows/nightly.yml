@@ -1,9 +1,15 @@
 name: nightly
 
 # Layer 3 at full depth (100,000 runs) and layer 5 (Stryker mutation score >= 85 %).
+#
+# No schedule: the 2026-11-03 election is over, so a daily run only produced failure emails
+# (decision by the project owner, 2026-11-30). Run it by hand before the next election and before
+# any release that changes parse, merge, verify, checks or validate:
+#   Actions > nightly > Run workflow (or: gh workflow run nightly.yml)
+# To bring the schedule back, add under `on:`:
+#   schedule:
+#     - cron: '17 7 * * 1' # Mondays 03:17 America/New_York (EDT) / 02:17 (EST)
 on:
-  schedule:
-    - cron: '17 7 * * *' # 03:17 America/New_York (EDT)
   workflow_dispatch:
 
 permissions:

@@ -129,7 +129,7 @@ No internet? Drop CSVs in `Results/`, run `Run_Monitor.bat`, open the pages with
 Public trust depends on this: every displayed number is proven equal to the source CSV. See [TESTING.md](TESTING.md).
 - `npm test` and `npm run test:pr` (with coverage gates) run on every PR, with `npm audit`, gitleaks and osv-scanner.
 - `npm run test:emulator` and `npm run a11y:admin` run on every PR (CI job `emulator`); `npm run a11y` in CI job `pages`; `npm run e2e:browsers` in CI job `browsers`.
-- Nightly: property tests at 100,000 runs and Stryker mutation testing (≥ 85 %).
+- Run by hand (Actions > nightly > Run workflow; no schedule since the 2026-11-03 election): property tests at 100,000 runs and Stryker mutation testing (≥ 85 %). Run it before the next election.
 
 ## Troubleshooting
 - "permission-denied": the user is not in `admins`.

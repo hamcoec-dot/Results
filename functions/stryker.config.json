@@ -11,8 +11,18 @@
       "test/parity.test.js",
       "test/checks.test.js",
       "test/validate.test.js",
+      "test/validate-exact.test.js",
       "test/snapshots.test.js",
-      "test/retry.test.js"
+      "test/retry.test.js",
+      "test/writeins.test.js",
+      "test/early-split.test.js",
+      "test/merge-exact.test.js",
+      "test/archive.test.js",
+      "test/golden.test.js",
+      "test/publish.test.js",
+      "test/records.test.js",
+      "test/review.test.js",
+      "test/service.test.js"
     ]
   },
   "coverageAnalysis": "perTest",

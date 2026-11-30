@@ -10,6 +10,7 @@ const { parseRows, resultColumns, FIXES, LEGACY } = require('../src/parse');
 const { mergeParsedData, splitEarly, HIDE_ZERO_VOTE_WRITE_INS } = require('../src/merge');
 const { spawnSync } = require('node:child_process');
 const { verify, candidateColumns } = require('../src/verify');
+const { REPO } = require('./helpers/fixtures');
 const { buildResults } = require('../src/pipeline');
 const { badNumberCells } = require('../src/checks');
 const { buildReview } = require('../src/review');
@@ -272,7 +273,7 @@ test('the certified pair: early-only certified file + certified file splits Fred
 test('convert_data.py with NAMED_WRITE_INS=1 reads the same write-ins (the check-live-pages reference)', (t) => {
   const py = process.env.PYTHON || (process.platform === 'win32' ? 'python' : 'python3');
   if (spawnSync(py, ['--version']).status !== 0) return t.skip('no Python');
-  const repo = path.join(__dirname, '..', '..');
+  const repo = REPO; // found by walking up: the suite also runs inside Stryker's sandbox
   const script = [
     'import sys, json, convert_data as c',
     'out = []',

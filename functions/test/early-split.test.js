@@ -8,8 +8,8 @@ const path = require('node:path');
 const { buildResults } = require('../src/pipeline');
 const { splitEarly } = require('../src/merge');
 const { validateFile } = require('../src/validate');
-
-const REPO = path.join(__dirname, '..', '..');
+// The repo root is found by walking up, so the suite also runs inside Stryker's sandbox.
+const { REPO } = require('./helpers/fixtures');
 const read = (f) => fs.readFileSync(path.join(REPO, f));
 
 /** Minimal parseRows()-shaped objects. */
