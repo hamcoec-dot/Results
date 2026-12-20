@@ -41,7 +41,7 @@ Tests ran in this session and passed; build and lint pass; the real user flow wa
 - Merge tested, Reviewer-approved work when CI is green. Work branches may be pushed freely; push to main only Reviewer-approved code, in batched releases.
 - Standing approval to merge tested work. Every production deploy needs the owner's click in GitHub ("Review deployments"); never approve a production step yourself.
 - Permission, IAM and billing changes need the owner's approval typed in the thread; a "yes" in the project chat is not enough.
-- A change to runtime dependencies goes to staging first: deploy the branch, run the test election, smoke and load tests and scans, and merge only when they are green.
+- A change to runtime dependencies goes to staging first: deploy the branch to staging, run the staging test election (upload, review, publish, verify) and the smoke test, and merge only when they pass.
 - Never ask the owner to review code or to run `/compact`; ask only for decisions and account steps, and notify the owner whenever they are needed.
 - Decisions always come with a recommendation, as a numbered list: ones needing a named answer grouped apart from "go with recommendations" ones.
 
@@ -58,5 +58,5 @@ Tests ran in this session and passed; build and lint pass; the real user flow wa
 - After any page code change, Cloudflare needs Caching > Purge Everything (a person does this).
 - New public-page specs go in `BEHAVIOUR` in `a11y/playwright.config.js`.
 - Publishing runs entirely from the admin page, with no outside approval; rehearsals that already pass are not re-tested.
-- Keep no project files in Google Drive; use a local project folder.
+- Keep no project files in Google Drive; anything found there is moved to a local project folder, and the Drive copy is removed only after the move is verified.
 - Commands: see `TESTING.md` and `.claude/skills/verify/SKILL.md`.
