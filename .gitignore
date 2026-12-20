@@ -19,3 +19,6 @@ functions/.stryker-tmp/
 # Playwright (npm run a11y)
 test-results/
 playwright-report/
+
+# Private facts for this PC (see CLAUDE.md "Where rules live")
+/CLAUDE.local.md
