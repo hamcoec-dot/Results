@@ -49,6 +49,7 @@ Tests ran in this session and passed; build and lint pass; the real user flow wa
 - Drop a trailing repeated town from contest titles (2026-11). Hide the "1 to 2 business days" precinct disclaimer when the precinct page is on. Show the primary R/D boxes only when `isPrimaryElection()`. Hide the "Election Day precincts reporting" line in the Early & Absentee view.
 - Do not show write-in totals, undervotes or overvotes (2026-11-04). Exception (2026-11-20): named certified write-ins show even at 0 votes, labelled "(Certified Write-in)" after the name, in all three views when the early split is known (otherwise All Ballots only). Never show "Write-ins not assigned". CSV downloads follow the same rules.
 - Election Day on the page = Election Day + Provisional; Early = Early + Absentee + UOCAVA + Nursing Home (2026-11-17).
+- Property Rights pseudo-precincts (Collegedale, East Ridge) stay classified as they are today, split Early and Election Day by row order; do not move them all to Election Day (owner decision, 2026-12-21).
 - Registered voters rising on a final upload is normal (inactive voters reactivated); show no warning (2026-11-20).
 - No Cloudflare redirect rules; case-insensitive redirects live in each site's `404.html`.
 
